@@ -385,6 +385,7 @@ h2 {
   margin-top: 18px;
 }
 
+<<<<<<< HEAD
 .architecture-panel {
   margin-top: 18px;
 }
@@ -426,10 +427,13 @@ h2 {
   font-size: 1.25rem;
 }
 
+=======
+>>>>>>> 49472370eaf838d30137c7ca5b0f414d05c6cc9e
 .chart-wrap {
   height: 370px;
 }
 
+<<<<<<< HEAD
 .chart-loading {
   display: grid;
   height: 100%;
@@ -438,6 +442,8 @@ h2 {
   font-weight: 800;
 }
 
+=======
+>>>>>>> 49472370eaf838d30137c7ca5b0f414d05c6cc9e
 .chart-wrap.small {
   height: 285px;
   margin-top: 20px;
@@ -536,6 +542,7 @@ input[type='range'] {
   .command-row {
     grid-template-columns: repeat(2, 1fr);
   }
+<<<<<<< HEAD
 
   .architecture-flow {
     grid-template-columns: 1fr;
@@ -545,6 +552,8 @@ input[type='range'] {
     justify-self: center;
     transform: rotate(90deg);
   }
+=======
+>>>>>>> 49472370eaf838d30137c7ca5b0f414d05c6cc9e
 }
 
 @media (max-width: 640px) {
